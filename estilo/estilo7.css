@@ -1,0 +1,86 @@
+/* ====== ESTILO GENERAL ====== */
+body {
+    background: #f3e5f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ====== HEADER ====== */
+header {
+    background: linear-gradient(90deg, #6f42c1, #5a32a3);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* ====== CONTENEDOR ====== */
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* ====== TÍTULOS ====== */
+h2, h3 {
+    color: #6f42c1;
+    font-weight: bold;
+}
+
+/* ====== FORMULARIO ====== */
+form {
+    background: #f8f0fc;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* EFECTO INPUT */
+.form-control:focus {
+    border-color: #6f42c1;
+    box-shadow: 0 0 5px rgba(111, 66, 193, 0.5);
+}
+
+/* ====== BOTÓN ====== */
+button {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* HOVER BOTÓN */
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.3);
+}
+
+/* ====== IMAGEN ====== */
+img {
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ====== TEXTO ====== */
+p {
+    text-align: justify;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
